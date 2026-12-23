@@ -1,0 +1,7 @@
+category,maxCssKb,maxJsKb,targetCls,a11yRole,zeroThirdPartyFonts
+hero,6,4,0,banner/region,true
+pricing,5,3,0,region+radiogroup,true
+comparison,4,2,0,table+scope,true
+faq,3,0,0,details/summary,true
+social_proof,4,2,0,list/blockquote,true
+cta_footer,4,1,0,contentinfo,true

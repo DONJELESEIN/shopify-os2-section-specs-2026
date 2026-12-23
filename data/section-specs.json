@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://sectionsupply.com/",
+  "updatedAt": "2026-12-23",
+  "specs": [
+    {
+      "category": "hero",
+      "maxCssKb": 6,
+      "maxJsKb": 4,
+      "targetCls": 0,
+      "a11yRole": "banner/region",
+      "zeroThirdPartyFonts": true
+    },
+    {
+      "category": "pricing",
+      "maxCssKb": 5,
+      "maxJsKb": 3,
+      "targetCls": 0,
+      "a11yRole": "region+radiogroup",
+      "zeroThirdPartyFonts": true
+    },
+    {
+      "category": "comparison",
+      "maxCssKb": 4,
+      "maxJsKb": 2,
+      "targetCls": 0,
+      "a11yRole": "table+scope",
+      "zeroThirdPartyFonts": true
+    },
+    {
+      "category": "faq",
+      "maxCssKb": 3,
+      "maxJsKb": 0,
+      "targetCls": 0,
+      "a11yRole": "details/summary",
+      "zeroThirdPartyFonts": true
+    },
+    {
+      "category": "social_proof",
+      "maxCssKb": 4,
+      "maxJsKb": 2,
+      "targetCls": 0,
+      "a11yRole": "list/blockquote",
+      "zeroThirdPartyFonts": true
+    },
+    {
+      "category": "cta_footer",
+      "maxCssKb": 4,
+      "maxJsKb": 1,
+      "targetCls": 0,
+      "a11yRole": "contentinfo",
+      "zeroThirdPartyFonts": true
+    }
+  ]
+}
