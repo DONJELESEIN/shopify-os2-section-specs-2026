@@ -1,0 +1,33 @@
+{
+  "title": "Web & Shopify OS 2.0 Section Engineering Specifications Dataset (2026)",
+  "description": "CC0-1.0 open-data 2026 reference specifications for Shopify Online Store 2.0 and web UI sections covering accessibility criteria, Core Web Vitals budgets, and Liquid schema constraints in JSON and CSV. Companion dataset for SectionSupply (https://sectionsupply.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "shopify",
+    "shopify-themes",
+    "online-store-2-0",
+    "core-web-vitals",
+    "web-performance",
+    "open-data",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sectionsupply.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sectionsupply.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
